@@ -1,0 +1,1 @@
+![USECASE](https://github.com/jungeunlee95/shoppingmall-project/blob/master/1.%20Uecase%20%EC%82%AC%EC%A7%84.png?raw=true)
