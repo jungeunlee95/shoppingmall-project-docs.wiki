@@ -1,1 +1,1 @@
-![1562241839251](assets/https://github.com/jungeunlee95/shoppingmall-project/blob/master/3.%20DB%20Schema%20%EC%82%AC%EC%A7%84.png?raw=true)
+![1562241839251](https://github.com/jungeunlee95/shoppingmall-project/blob/master/3.%20DB%20Schema%20%EC%82%AC%EC%A7%84.png?raw=true)
