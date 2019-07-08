@@ -1,10 +1,10 @@
 **전체 usecase**
 
-![1562115625307](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562115625307.png)
+![1562115625307](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562115625307.png)
 
 **관리자 usecase**
 
-![1562115610252](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562115610252.png)
+![1562115610252](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562115610252.png)
 
 
 # # 관리자
@@ -17,7 +17,7 @@
 
 ### 2) 사용자 인증(관리자 로그인)
 
-![1562323645900](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562323645900.png)
+![1562323645900](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562323645900.png)
 
 <br>
 
@@ -29,7 +29,7 @@
 
 아래쪽엔 이미지 첨부로 등록
 
-![1562324365208](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562324365208.png)
+![1562324365208](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562324365208.png)
 
 ##### 3-1-1) 진열 여부 - 상품 진열여부
 
@@ -37,11 +37,11 @@
 
 #### 3-2) 상품 수정 
 
-![1562324496570](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562324496570.png)
+![1562324496570](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562324496570.png)
 
 #### 3-3) 상품 삭제
 
-![1562324571734](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562324571734.png)
+![1562324571734](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562324571734.png)
 
 <br>
 
@@ -53,7 +53,7 @@
 
 #### 4-3) 한정 재고 상품 관리
 
-![1562324859502](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562324859502.png)
+![1562324859502](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562324859502.png)
 
 <br>
 
@@ -61,13 +61,13 @@
 
 #### 5-1) 주문 목록 확인
 
-![1562325065735](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562325065735.png)
+![1562325065735](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562325065735.png)
 
 <br>
 
 ### 6) 주문 상세 조회
 
-![1562325374510](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562325374510.png)
+![1562325374510](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562325374510.png)
 
 <br>
 
@@ -75,8 +75,8 @@
 
 #### 7-1) 회원조회
 
-![1562326336545](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562326336545.png)
+![1562326336545](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562326336545.png)
 
 #### 7-2) 회원삭제
 
-![1562326360207](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562326360207.png)
+![1562326360207](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20%26%20storyboard/assets/1562326360207.png)
