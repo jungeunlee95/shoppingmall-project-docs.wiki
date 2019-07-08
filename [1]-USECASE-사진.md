@@ -1,1 +1,1 @@
-![USECASE](https://github.com/jungeunlee95/shoppingmall-project/blob/master/1.%20Uecase%20%EC%82%AC%EC%A7%84.png?raw=true)
+![USECASE](https://github.com/jungeunlee95/shoppingmall-project/blob/master/1%EC%A3%BC%EC%B0%A8/1.%20usecase%20&%20storyboard/1.%20Uecase%20%EC%82%AC%EC%A7%84.png?raw=true)
