@@ -1,11 +1,11 @@
 
-![1562241839251](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562241839251.png)
+![1562241839251](https://github.com/jungeunlee95/shoppingmall-project/blob/master/1%EC%A3%BC%EC%B0%A8/2.%20DB/DB%20Schema%20%EC%82%AC%EC%A7%84.png?raw=true)
 
 ------
 
 # [1] product (상품) 
 
-![1562242238876](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562242238876.png)
+![1562242238876](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/2.%20DB/assets/1562242238876.png)
 
 - 상품 테이블에서 진열여부는 해당 상품을 리스트에서 보여줄 지 여부를 판단한다.
 - 옵션여부는 해당 상품이 옵션(색상, 사이즈)과 같은 특성을 갖고 있는 지 여부를 판단한다.
@@ -16,7 +16,7 @@
 
 # [2] category(카테고리)
 
-![1562239207764](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562239207764.png)
+![1562239207764](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/2.%20DB/assets/1562239207764.png)
 
 - 카테고리 테이블은 상위 카테고리와 하위 카테고리를 나누기 위해 그룹넘버, 깊이 컬럼을 넣었다.
 
@@ -54,7 +54,7 @@
 
 # [3] option(옵션), finaloption(옵션)
 
-![1562239648428](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562239648428.png)
+![1562239648428](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/2.%20DB/assets/1562239648428.png)
 
 - 옵션은 3개의 테이블로 나누었다.
 
@@ -142,7 +142,7 @@
 
 # [4] 주문(order)
 
-![1562327459439](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562327459439.png)
+![1562327459439](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/2.%20DB/assets/1562327459439.png)
 
 - 비회원 주문일 경우 회원의 정보를 입력으로 받고, 회원일 경우 `user` 테이블에서 데이터를 가져와 넣어준다.
 - 회원일 경우는 비밀번호가 필요없으며, 비회원일 경우 주문조회를 할 때 비밀번호를 입력받는다.
@@ -153,7 +153,7 @@
 
 # [4] 주문상세(orderdetail)
 
-![1562314845265](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562314845265.png)
+![1562314845265](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/2.%20DB/assets/1562314845265.png)
 
 - 주문 상세의 경우 모든 상품을 가지고 있는 `order`테이블의 상세정보이다.
 
@@ -177,7 +177,7 @@
 
 # [5] 회원(user)
 
-![1562327437736](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562327437736.png)
+![1562327437736](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/2.%20DB/assets/1562327437736.png)
 
 - 회원 테이블의 회원 개인 정보와 관련된 컬럼은 암호화를 할 예정이다.
 - 생년월일은 선택사항이다.
@@ -187,7 +187,7 @@
 
 # [6] 장바구니(cart)
 
-![1562322135170](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562322135170.png)
+![1562322135170](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/2.%20DB/assets/1562322135170.png)
 
 - 장바구니는 `최종옵션_번호`에 해당하는 상품과 해당 상품의 수량을 저장할 수 있다.
 - 조회시(SELECT) `WHERE 회원_번호=1`과 같이 해당 회원의 장바구니에 담긴 모든 상품을 가져온다.
@@ -197,7 +197,7 @@
 
 # [7] 결제방식(payment) & 결제상세(paymentdetail)
 
-![1562322289682](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562322289682.png)
+![1562322289682](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/2.%20DB/assets/1562322289682.png)
 
 - **결제 방식(payment) 예시 데이터**
 
@@ -226,7 +226,7 @@
 
 # [8] 주소(address)
 
-![1562322589910](https://github.com/jungeunlee95/shoppingmall-project/raw/master/assets/1562322589910.png)
+![1562322589910](https://github.com/jungeunlee95/shoppingmall-project/raw/master/1%EC%A3%BC%EC%B0%A8/2.%20DB/assets/1562322589910.png)
 
 - 주소의 경우 회원이 주문시 입력한 주소를 저장한다. (비회원 해당 X)
 
